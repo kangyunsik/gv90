@@ -1,0 +1,10 @@
+{
+  "sdk": "meshy-game-sdk/1.3.0",
+  "capabilities": {
+    "save": 1,
+    "language": 1,
+    "sound": 1,
+    "fullscreen": 1,
+    "leaderboard": 1
+  }
+}

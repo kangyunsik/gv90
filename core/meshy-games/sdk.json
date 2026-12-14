@@ -1,0 +1,24 @@
+{
+  "repository": "taichi-dev/meshy-game-platform",
+  "commit": "3a87b811a5b57d2521765b0f5d265c680e3abdb5",
+  "version": "1.3.0",
+  "files": {
+    "base/fullscreen.js": "e06bbfd6f5427d6c194d5831e5ace60e8f3d95da18456eae6ee58f52ed458af5",
+    "base/leaderboard/board.js": "db77174edfe1cdc4f2b1bde6a636f693910f9acce13c4b471532cc9d6ab04a06",
+    "base/leaderboard/channel.js": "c20e43c08542919de3c1bd6348d6c59231b44a05bd224089f5396e727f644583",
+    "base/leaderboard/context.js": "15bae3e7f40daa1762cd6763e887771ce4829fb3e41ef04f56cf16aba8fc1d53",
+    "base/leaderboard/index.js": "4b8565deb29dca4cc056bb2433555000d7342c33d96df0534bae9970c34c202b",
+    "base/leaderboard/kit.js": "0047a4e8f5e37178f339840f3ed531a5b0e47c7e7f07595f524d88b428a4b6b1",
+    "base/leaderboard/local.js": "2e85a20bfec41b0f4b7cf7cd3a43b6facb259922b52b87ad563f8e8316f26ebf",
+    "base/leaderboard/run.js": "af16642341837e823cd87763e6ea1f2aee2dde5ee29e46524a7704b534ebf7f6",
+    "base/leaderboard/site.js": "aeeaf00d30c5c893033ab512e5ed982853269fb0e8502683380885fe05eb841c",
+    "base/leaderboard/snapshot.js": "ab5a2d8ea50a5252f2d2ac579f98b78a60daf1892b9365bce88eb67ab5d8cfc1",
+    "base/leaderboard/values.js": "54d9e12751c23bd36dc3cce483d18c036b2aaeddbc420f6218a295f5d28cf906",
+    "base/saves.js": "90834f915a32e87677a6b6d9371e79ab68afec97b5afe453723b36997950fe97",
+    "base/sound.js": "e6d2c8febe48ddccf253efa587e82f515f590bb75cc5d8feb3f5dbf8c0670087",
+    "base/storage.js": "c9a807b7ecd910c51e096a34235bcf629c2889980ef0c08a9a3a2f455d0651f6",
+    "base/text-format.js": "e2008712623e61fd865434a5b2ed1ba833e159d190b0dadb11ee31fb18971a4c",
+    "base/text.js": "6aa787dd489e471fcd446f8b92a20316b35dd31e7af399d4fac46dbd48bafe80"
+  },
+  "features": "5ff77d18a95afbfb95cfe2ac35842e07b27284378e7ae9cf09c4220bd6962018"
+}

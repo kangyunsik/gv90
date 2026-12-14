@@ -1,0 +1,10 @@
+{
+ "params":[
+  {"id":"thrust","label":"가속 힘","value":2250,"min":1400,"max":3600,"step":50},
+  {"id":"grip","label":"아스팔트 접지력","value":1.65,"min":0.8,"max":2.7,"step":0.05},
+  {"id":"spring","label":"서스펜션 강성","value":32,"min":16,"max":50,"step":1},
+  {"id":"steer","label":"저속 조향각","value":24,"min":12,"max":26,"step":1},
+  {"id":"fastSteer","label":"고속 조향 반응","value":0.57,"min":0.4,"max":0.95,"step":0.01},
+  {"id":"speed","label":"최고 속도 (km/h)","value":139,"min":70,"max":175,"step":1}
+ ]
+}

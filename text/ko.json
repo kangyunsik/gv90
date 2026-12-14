@@ -1,0 +1,6 @@
+{
+ "page.title":"GV90 · 서킷 테스트","page.loading":"차량과 서킷을 준비하는 중",
+ "game.tag":"주행 테스트 / 01","game.title":"GV90 서킷 테스트","game.subtitle":"폐쇄 코스 · 자유 주행",
+ "game.chase":"추적 카메라","game.cockpit":"운전석","game.speed":"km/h","game.surface":"아스팔트","game.runoff":"코스 이탈 · 접지력 감소","game.barrier":"가드레일 접촉","game.resetdone":"출발 위치로 복귀",
+ "game.keys":"WASD / 방향키  주행   ·   Space  브레이크   ·   C  시점   ·   R  복귀","game.keys_compact":"WASD 주행  ·  C 시점  ·  R 복귀", "game.cam_button":"시점 전환", "game.reset_button":"복귀", "game.accel":"가속", "game.brake":"브레이크", "game.reverse":"제동 / 후진", "game.pause":"일시 정지", "game.resume":"계속 달리기", "game.lap":"주행 시간", "game.gear_d":"D", "game.gear_r":"R", "game.gear_n":"N"
+}

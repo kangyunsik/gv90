@@ -1,0 +1,12 @@
+{
+  "look":"realistic",
+  "cues":[
+    {"id":"ev_motor","when":"An electric motor rises in pitch and load as the driver accelerates, then recedes when the pedal is released.","event":"vehicle.car","thing":"electric motor","loop":true,"source":"code","preset":"ev_motor_harmonics"},
+    {"id":"road_roll","when":"The tires roll over the asphalt faster as the car gains speed.","event":"move.slide","thing":"tire road noise","loop":true,"source":"code","preset":"speed_filtered_tread","stand_in":true,"differs":"Filtered, velocity-controlled synthesized rolling texture, not a recorded road tire."},
+    {"id":"gravel","when":"The rolling sound gets rougher while the tires run off the asphalt onto the shoulder.","event":"move.slide","thing":"gravel tire","loop":true,"source":"code","preset":"speed_filtered_tread","stand_in":true,"differs":"The rolling layer is widened and amplified on the shoulder instead of using a gravel recording."},
+    {"id":"skid","when":"The tires squeal only when the driver slips sideways or brakes hard at speed.","event":"vehicle.brake","thing":"tire squeal","loop":true,"source":"code","preset":"slip_filtered_squeal"},
+    {"id":"rail_hit","when":"The vehicle makes a new impact contact with a guardrail.","event":"impact.generic","thing":"guardrail","source":"missing","differs":"Outside the requested motor and tire audio scope."},
+    {"id":"camera_change","when":"The player switches the driving camera.","event":"ui.toggle","source":"missing","differs":"Outside the requested motor and tire audio scope."},
+    {"id":"reset","when":"The player returns the vehicle to the start.","event":"ui.confirm","source":"missing","differs":"Outside the requested motor and tire audio scope."}
+  ]
+}
